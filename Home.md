@@ -28,4 +28,6 @@ Below are planned milestones that have a set version number. This version number
 
 [Asset Manager - v0.2.x](v0.2.x)
 
-[Further ORM Build Out - v0.3.x](v0.3.x)
+[Child Views - v0.3.x](v0.3.x)
+
+[Admin Helpers - v0.4.x](v0.4.x)
