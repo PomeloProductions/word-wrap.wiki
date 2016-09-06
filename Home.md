@@ -31,3 +31,5 @@ Below are planned milestones that have a set version number. This version number
 [Child Views - v0.3.x](v0.3.x)
 
 [Admin Helpers - v0.4.x](v0.4.x)
+
+[Asset Autoloading - v0.5.x](v0.5.x)
