@@ -20,6 +20,8 @@ Below are far off milestones that will be implemented in the near future. Versio
 
 Below are planned milestones that have a set version number. This version number and implementation will not change.
 
+[DB Automatic Upgrades - v0.10.x](v0.10.x)
+
 [API Clean Up - v1.0.x](v1.0.x)
 
 ## Completed Milestones ##
@@ -37,3 +39,7 @@ Below are planned milestones that have a set version number. This version number
 [Mustache Templates - v0.6.x](v0.6.x)
 
 [Moved Admin Task Execution - v0.7.x](v0.7.x)
+
+[Automatic Short Code and Model Loading - v0.8.x](v0.8.x)
+
+[Model Upgrading - v0.9.x](v0.9.x)
