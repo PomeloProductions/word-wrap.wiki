@@ -33,3 +33,5 @@ Below are planned milestones that have a set version number. This version number
 [Admin Helpers - v0.4.x](v0.4.x)
 
 [Asset Autoloading - v0.5.x](v0.5.x)
+
+[Mustache Templates - v0.6.x](v0.6.x)
