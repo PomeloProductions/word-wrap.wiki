@@ -35,3 +35,5 @@ Below are planned milestones that have a set version number. This version number
 [Asset Autoloading - v0.5.x](v0.5.x)
 
 [Mustache Templates - v0.6.x](v0.6.x)
+
+[Moved Admin Task Execution - v0.7.x](v0.7.x)
