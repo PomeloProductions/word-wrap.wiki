@@ -1,4 +1,4 @@
-# Screaming Aces Unity #
+# Word Wrap #
 
 The goal of this framework is to have a bit of scaffolding to quickly build WordPress plugins. There are a lot of issues with the current implementation, but they will slowly be resolved.
 
@@ -25,3 +25,5 @@ Below are planned milestones that have a set version number. This version number
 ## Completed Milestones ##
 
 [Initial Build - v0.1.x](v0.1.x)
+
+[Asset Manager - v0.2.x](v0.2.x)
